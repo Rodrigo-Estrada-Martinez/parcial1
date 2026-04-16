@@ -1,0 +1,48 @@
+body {
+    font-family: Arial;
+    background: #ddd;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    background: white;
+    padding: 20px;
+}
+
+h2 {
+    background: #1f4e79;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th {
+    background: #1f4e79;
+    color: white;
+}
+
+td, th {
+    border: 1px solid #999;
+    padding: 8px;
+    text-align: center;
+}
+
+.buttons {
+    margin-top: 20px;
+    text-align: center;
+}
+
+button {
+    background: #1f4e79;
+    color: white;
+    padding: 10px;
+    margin: 5px;
+    border: none;
+}
